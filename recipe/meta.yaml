@@ -1,5 +1,5 @@
 {% set name = "treelite" %}
-{% set version = "4.9.0" %}
+{% set version = "5.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/dmlc/treelite/archive/{{ version }}.tar.gz
-  sha256: 23cb6b56f4db5ce0695bfbdf2d9b5a70bd8c39ca2dd1ba099a38f0fe790661f2
+  sha256: 43314cb13247def1cc373144b8c34117435629b98abe9fc84ce427f4f1a0bc24
   patches:
     - 0001-Open-libtreelite.so-with-global-visibility.patch
 
